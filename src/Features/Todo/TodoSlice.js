@@ -2,13 +2,13 @@ import  {createSlice, nanoid} from '@reduxjs/toolkit'
 
 
 
-const initaialState = {
+const initialState = {
     todos: [{id:1, text: 'world'}]
 }
 
 export const todoSlice = createSlice({
     name: 'todo',
-    initaialState,
+    initialState,
     reducers: {
         addTodo : (state, action) => {
             const todo = {
